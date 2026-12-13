@@ -1,5 +1,8 @@
 # DarkRoom
 
+![DarkRoom · Project House](assets/project-house-hero.svg)
+
+
 DarkRoom is a focused, local-first, nondestructive photo editor for desktop and mobile browsers.
 
 **Open a photo. Edit it. Export it.**
